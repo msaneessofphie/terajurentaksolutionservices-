@@ -42,7 +42,7 @@ header::after { content:""; position:absolute; bottom:-2px; height:2px; width:28
 .menu { display:none; }
 main { overflow:hidden; }
 main section { padding-block:92px; }
-.hero { position:relative; isolation:isolate; display:flex; align-items:center; min-height:clamp(550px,72vh,760px); padding-block:95px; background-image:linear-gradient(90deg,rgba(15,16,19,.97) 0%,rgba(15,16,19,.88) 28%,rgba(15,16,19,.50) 58%,rgba(15,16,19,.14) 100%),linear-gradient(0deg,#111318 0%,transparent 26%),url('assets/industrial-hero.jpg'); background-color:#242a30; background-size:cover; background-position:center; border-bottom:1px solid #4b333b; }
+.hero { position:relative; isolation:isolate; display:flex; align-items:center; min-height:clamp(550px,72vh,760px); padding-block:95px; background-image:linear-gradient(90deg,rgba(15,16,19,.94) 0%,rgba(15,16,19,.80) 30%,rgba(15,16,19,.42) 58%,rgba(15,16,19,.09) 100%),linear-gradient(0deg,#111318 0%,transparent 26%),url('assets/corporate-building-hero.jpg'); background-color:#242a30; background-size:cover; background-position:center; border-bottom:1px solid #4b333b; }
 .hero::before { content:""; position:absolute; z-index:-1; inset:0; background:linear-gradient(120deg,transparent 77%,#b2293538 77.15%,#ab283522 79%,transparent 79.2%); pointer-events:none; }
 .hero .inner { position:relative; }
 .hero h1 { max-width:930px; font-size:clamp(3.1rem,6.2vw,6rem); margin-bottom:1.45rem; letter-spacing:-.049em; }
@@ -150,7 +150,7 @@ footer { padding-block:38px; background:#0c0e11; border-top:2px solid #762534; }
   .js .navlinks a.active { border-left:3px solid #ed555d; background:#38272c; }
   .js .navlinks a:last-child { margin:4px 0; border:1px solid #b44a54; background:var(--metal); }
   .navlinks a:not(:last-child)::after { display:none; }
-  .hero { min-height:540px; padding-block:76px; background-position:64% center; background-image:linear-gradient(90deg,#101216ed,#101216a3 57%,#1012166a),linear-gradient(0deg,#101216a0,transparent 45%),url('assets/industrial-hero.jpg'); }
+  .hero { min-height:540px; padding-block:76px; background-position:64% center; background-image:linear-gradient(90deg,#101216ed,#101216a3 57%,#1012166a),linear-gradient(0deg,#101216a0,transparent 45%),url('assets/corporate-building-hero.jpg'); }
   .hero h1 { font-size:clamp(2.8rem,8vw,4.6rem); }
   .split { grid-template-columns:1fr; gap:30px; }
   .split img { aspect-ratio:16/10; box-shadow:7px 7px 0 #48222b, var(--shadow); }
